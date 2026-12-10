@@ -1,0 +1,10 @@
+numpy
+pandas
+scikit-learn
+fcapy
+matplotlib
+seaborn
+networkx
+torch==2.12.0
+torch_sparse==0.6.18
+sparselinear==0.0.5
